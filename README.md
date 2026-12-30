@@ -1,6 +1,9 @@
 # Tic-Tac-Toe (Client-Side Web Game)
 
-A simple, responsive Tic-Tac-Toe web game built with **TypeScript + Vite** and ready to host on **GitHub Pages** — no backend server required.
+A simple, responsive Tic-Tac-Toe web game built with **TypeScript + Vite** and hosted on **GitHub Pages** — no backend server required.
+
+- **Live Demo:** https://adinovap20.github.io/tic-tac-toe
+- **Source Code:** https://github.com/adinovap20/tic-tac-toe
 
 ## Features
 - **Vs Computer:** Easy, Medium, and Unbeatable (Minimax with alpha-beta pruning) AI. Play as `X` or `O`.
@@ -33,3 +36,7 @@ npm run dev
 4. Every push to `main` automatically runs tests, builds `dist/`, and publishes the site.
 
 > **Note on Online Multiplayer:** PeerJS uses its free public signaling server only for the initial handshake, then sends game moves directly between browsers over WebRTC. Strict corporate firewalls or symmetric NATs may occasionally block direct peer-to-peer connections.
+
+## License
+
+MIT © [Aditya Panat](LICENSE)

@@ -11,8 +11,13 @@
     "typecheck": "tsc --noEmit"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Aditya Panat",
+  "license": "MIT",
+  "homepage": "https://adinovap20.github.io/tic-tac-toe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adinovap20/tic-tac-toe.git"
+  },
   "type": "module",
   "dependencies": {
     "peerjs": "^1.5.5"

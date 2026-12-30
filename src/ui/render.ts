@@ -393,13 +393,20 @@ export function renderApp(root: HTMLElement, state: AppState, handlers: UIHandle
     shell.append(statusEl);
   }
 
-  const footnote = el(
-    'p',
-    'footnote',
-    state.mode === 'online'
-      ? 'Peer-to-peer multiplayer via WebRTC (PeerJS) — no backend server needed.'
-      : 'Client-side only • Ready for GitHub Pages',
+  const footnote = el('p', 'footnote');
+  footnote.append(
+    document.createTextNode(
+      state.mode === 'online'
+        ? 'Peer-to-peer via WebRTC (PeerJS) • '
+        : 'Client-side only • ',
+    ),
   );
+  const repoLink = document.createElement('a');
+  repoLink.href = 'https://github.com/adinovap20/tic-tac-toe';
+  repoLink.target = '_blank';
+  repoLink.rel = 'noopener noreferrer';
+  repoLink.textContent = 'View on GitHub';
+  footnote.append(repoLink);
   shell.append(footnote);
 
   root.append(shell);
